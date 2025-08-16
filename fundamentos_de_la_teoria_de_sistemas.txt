@@ -1,0 +1,53 @@
+
++> Historia:
+
+  - La teoría se remonta a los orígenes de la ciencia y la filosofía, 
+  sólo en la segunda mitad del siglo XX adquirió tonalidades de una 
+  ciencia formal gracias a los valiosos aportes teóricos del biólogo 
+  austríaco Ludwig von Bertalanffi (1901-1972).
+  
+  - Esta teoría tuvo formalidad hacia  la década de 1940 con el fin de 
+  proporcionar un marco teórico y práctico a las ciencias naturales y sociales. 
+  La teoría de Bertalanffy supuso un salto de nivel lógico en el pensamiento y 
+  la forma de mirar la realidad que influyó en la psicología y en la construcción de 
+  la nueva teoría sobre la comunicación humana.
+
++> Principios de la teoria de sistemas:
+
+  - TOTALIDAD: 
+  El sistema trasciende las características individuales de sus miembros,
+  
+  - ENTROPIA: 
+  Los sistemas tienden a conservar su identidad
+  
+  - SINERGIA:
+  Todo cambio en alguna de las partes afecta a todas las demás y en ocasiones al sistema,
+  ejemplo; si se golpea la mano todo el cuerpo humano reacciona.
+  
+  - FINALIDAD:
+  Los sistemas comparten metas comunes, es decir, que cada parte del sistema contribuye
+  al objetivo del sistema, ya sea que la contribución sea alta o baja.
+  
+  - EQUIFINALIDAD:
+  Las modificaciones del sistema son independientes de las condiciones iniciales, es decir,
+  que al inicio tiene un objetivo pero al modificarlo este no se desvie de su objetivo inicial,
+  ejemplo; se crea un avion para que vuele, se modifica para llevar cosas pero no pierde el 
+  objetivo inicial que es "que el avion vuele".
+  
+  - EQUIPONTECIALIDAD:
+  Permite a las partes restantes asumir las funciones de las partes extinguidas, es decir,
+  que si una parte del sistema dejo de funcionar el sistema debe contar con otros subsistemas
+  partes que solucionen o solventen esa falla.
+  
+  - RETROALIMENTACION:
+  Los sistemas mantienen un constante intercambio de información, es decir, que las partes del 
+  sistema debe estar en comunicacion constante entre sus partes, ejemplo; el sistema digestivo,
+  que al recibir alimentos este sistema se compone de otros bubsistemas que estan comunicados.
+  
+  - OSMEOSTASIS:
+  Todo sistema viviente se puede definir por su tendencia a mantenerse estable, es decir,
+  quiere decir que en  cualquier situacion el sistema debe seguir funcionando.
+  
+  - MORFOGENESIS:
+  Todo sistema también se define por su tendencia al cambio, es decir , que el sistema tiene que tener 
+  la facilidad de ir cambiando con la finalidad que sea adaptable a medida que pasa ael tiempo.
